@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <title>WAS Insurance Task</title>
+</head>
+
+<body>
+    <!-- ===header=== -->
+    <header class="plan-head">
+        <div class="container">
+            <div class="main-plan-head-div">
+                <div class="row">
+                    <div class="col-6">
+                        <div class="back-div">
+                            <a href="/pages/index.html" class="back-div">
+                            <img src="/assets/images/back.png" alt="" class="back-img">
+                            <p class="back-text">Back</p>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="plan-logo-div">
+                            <img src="/assets/images/logo-6-white.png" alt="" class="plan-logo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="progress-bar-section">
+        <div class="container">
+            <div class="progress-main-div">
+                <div class="progress-wrap">
+
+                    <!-- progress line -->
+                    <div class="progress-line">
+                        <div class="progress-fill"></div>
+                    </div>
+
+                    <!-- steps -->
+                    <div class="steps">
+
+                        <div class="step done">
+                            <div class="icon">✓</div>
+                            <span>Get Quote</span>
+                        </div>
+
+                        <div class="step active">
+                            <div class="icon">✈</div>
+                            <span>Plan Option</span>
+                        </div>
+
+                        <div class="step">
+                            <div class="icon"></div>
+                            <span>Travellers</span>
+                        </div>
+
+                        <div class="step">
+                            <div class="icon last-icon"></div>
+                            <span>Payment</span>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+
+        </div>
+    </section>
+
+    <section class="destination-section">
+        <div class="container">
+            <div class="inner-div-dest">
+                <div class="row">
+                    <div class="col-4">
+                        <div class="dest-col-div">
+                            <p class="dest-title">Destination(s):</p>
+                            <p class="dest-sm-title">Austrailia</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="dest-col-div middle-col">
+                            <p class="dest-title">Dates:</p>
+                            <p class="dest-sm-title"> 04/11/2025 - 13/11/2025</p>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="last-col">
+                            <div class="dest-col-div">
+                                <p class="dest-title">Traveller Ages:</p>
+                                <p class="dest-sm-title"> 23</p>
+                            </div>
+                            <button class="edit-btn">Edit</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row detail-div">
+                    <div class="col-4">
+                        <div class="empty-div"></div>
+                    </div>
+                    <div class="col-4">
+                        <div class="dest-graph-div middle-gray-div">
+                            <div class="dest-img-div">
+                                <img src="/assets/images/Background.png" alt="" class="dest-img">
+                                <p class="dest-title-row">VOYAGER</p>
+                                <p class="sm-des-title">From $17.37</p>
+                                <p class="price">$15 <span class="sm-pr">.98</span></p>
+                                <p class="middle-title">Total Cost</p>
+                                <p class="middle-title-sm">Policy benefits listed below, per traveller limits apply</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-4">
+                        <div class="dest-graph-div yellow-div">
+                            <div class="dest-img-div">
+                                <img src="/assets/images/Background (1).png" alt="" class="dest-img">
+                                <p class="dest-title-row">VOYAGER</p>
+                                <p class="sm-des-title">From $17.37</p>
+                                <p class="price">$15 <span class="sm-pr">.98</span></p>
+                                <p class="middle-title">Total Cost</p>
+                                <p class="middle-title-sm">Policy benefits listed below, per traveller limits apply</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ------------------------------tables------------ -->
+                     <div class="for-shadow">
+                    <div class="price-tables">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="tables-div first-table-div">
+                                    <p class="table-data first-title">Cancellation or trip interruption</p>
+                                    <button type="button" class="toltip-btn" data-bs-toggle="tooltip"
+                                        data-bs-placement="top" data-bs-custom-class="custom-tooltip"
+                                        data-bs-title="This top tooltip is themed via CSS variables.">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div middle-table">
+                                    <p class="table-data">$1,000</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div">
+                                    <select id="price-select" class="form-select">
+                                        <option value="volvo">$4,000</option>
+                                        <option value="saab">$6,000</option>
+                                        <option value="vw">$5,000</option>
+                                        <option value="audi" selected>$10,000</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="price-tables">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="tables-div first-table-div">
+                                    <p class="table-data first-title">Luggage and personal effects</p>
+                                    <button type="button" class="toltip-btn" data-bs-toggle="tooltip"
+                                        data-bs-placement="top" data-bs-custom-class="custom-tooltip"
+                                        data-bs-title="This top tooltip is themed via CSS variables.">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div middle-table">
+                                    <p class="table-data">$500</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div">
+                                    <select id="price-select" class="form-select">
+                                        <option value="volvo">$4,000</option>
+                                        <option value="saab">$6,000</option>
+                                        <option value="vw">$5,000</option>
+                                        <option value="audi" selected>$10,000</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="price-tables">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="tables-div first-table-div">
+                                    <p class="table-data first-title">Travel Delay</p>
+                                    <button type="button" class="toltip-btn" data-bs-toggle="tooltip"
+                                        data-bs-placement="top" data-bs-custom-class="custom-tooltip"
+                                        data-bs-title="This top tooltip is themed via CSS variables.">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-4 not-css">
+                                <div class="tables-div middle-table ">
+                                    <p class="table-data">not available</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div">
+                                    <p class="table-data">$1000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="price-tables">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="tables-div first-table-div">
+                                    <p class="table-data first-title">Personal Liability</p>
+                                    <button type="button" class="toltip-btn" data-bs-toggle="tooltip"
+                                        data-bs-placement="top" data-bs-custom-class="custom-tooltip"
+                                        data-bs-title="This top tooltip is themed via CSS variables.">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-4 not-css">
+                                <div class="tables-div middle-table">
+                                    <p class="table-data">not available</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div">
+                                    <p class="table-data">$2,500,00</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="option-div">
+                        <p class="option-text">Optional Cover</p>
+                    </div>
+                    <div class="price-tables">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="tables-div first-table-div">
+                                    <p class="table-data first-title">Rental Vehicle Excess</p>
+                                    <button type="button" class="toltip-btn" data-bs-toggle="tooltip"
+                                        data-bs-placement="top" data-bs-custom-class="custom-tooltip"
+                                        data-bs-title="This top tooltip is themed via CSS variables.">
+                                        i
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div middle-table">
+                                    <p class="table-data">$1,000</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="tables-div">
+                                    <select id="price-select" class="form-select">
+                                        <option value="volvo">$4,000</option>
+                                        <option value="saab">$6,000</option>
+                                        <option value="vw">$5,000</option>
+                                        <option value="audi" selected>$10,000</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="price-tables-btn">
+                        <div class="row">
+                            <div class="col-4">
+                                <div class="tables-div first-table-div">
+                                    <a href="#" class="benefits">show all benefit</a>
+                                </div>
+                            </div>
+                            <div class="col-4 text-center">
+                                <div class="tables-div middle-table">
+                                    <button class="paid-btn ">Choose Plan</button>
+                                </div>
+                                <a href="#" class="benefits">show all benefit</a>
+                            </div>
+                            <div class="col-4 text-center">
+                                <div class="tables-div">
+                                    <button class="paid-btn color-yellow">Choose Plan</button>
+                                </div>
+                                <a href="#" class="benefits">show all benefit</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="foot">
+        <div class="container">
+            <div class="foot-main-div">
+                <div class="copy-text">
+                    <p class="cp-txt">©2025 Logo Ipsum. All Rights Reserved.</p>
+                </div>
+                <div class="foot-titel-div">
+                    <p class="cp-txt fot-txt">Privacy Policy &nbsp;|&nbsp; Terms & Conditions</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="/assets/js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script>
+        function setStep(step) {
+            const steps = document.querySelectorAll(".step");
+            const fill = document.querySelector(".progress-fill");
+
+            steps.forEach((s, i) => {
+                s.classList.remove("done", "active");
+
+                if (i < step) s.classList.add("done");
+                else if (i === step) s.classList.add("active");
+            });
+
+            fill.style.width = (step / (steps.length - 1)) * 100 + "%";
+        }
+
+        // example
+        setStep(1); // 0,1,2,3
+
+    </script>
+
+</body>
+
+</html>

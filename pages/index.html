@@ -10,7 +10,7 @@
     <title>WAS Insurance Task</title>
 </head>
 
-<body>
+<body class="body-tage">
     <!-- ===header=== -->
     <header class="header-div">
         <div class="container">
@@ -37,12 +37,12 @@
                                                 <div class="menu-div">
                                                     <ul class="menu-list">
                                                         <li class="menu-item">
-                                                            <div class="dropdown">
+                                                            <div class="dropdown menu-drop">
                                                                 <a class="menu-item-a" href="#" role="button"
                                                                     data-bs-toggle="dropdown" aria-expanded="false">
                                                                     Travel Insurance
-                                                                    <img class="arrow" src="/assets/images/white-arrow.svg"
-                                                                        alt="">
+                                                                    <img class="arrow"
+                                                                        src="/assets/images/white-arrow.svg" alt="">
                                                                 </a>
                                                             </div>
                                                         </li>
@@ -53,7 +53,8 @@
                                                                 <a class="menu-item-a" href="#" role="button"
                                                                     data-bs-toggle="dropdown" aria-expanded="false">
                                                                     Customer Service
-                                                                    <img class="arrow" src="/assets/images/whtie-down-arrow.svg"
+                                                                    <img class="arrow"
+                                                                        src="/assets/images/whtie-down-arrow.svg"
                                                                         alt="">
                                                                 </a>
 
@@ -111,23 +112,60 @@
                                 </ul>
                             </div>
                         </li>
-                        <li class="menu-item"><a class="menu-item-a" href="/pages/plan-page.html">Emergency Assistance</a></li>
+                        <li class="menu-item"><a class="menu-item-a" href="/pages/plan-page.html">Emergency
+                                Assistance</a></li>
                         <li class="menu-item">
                             <div class="dropdown">
-                                <a class="menu-item-a" href="#" role="button" data-bs-toggle="dropdown"
-                                    aria-expanded="false">
+                                <a class="menu-item-a" href="/pages/document.html" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
                                     Customer Service
                                     <img class="arrow" src="/assets/images/Vector.svg" alt="">
                                 </a>
-
-                                <ul class="dropdown-menu">
-                                    <li><a class="dropdown-item" href="#">Action</a></li>
-                                    <li><a class="dropdown-item" href="#">Another action</a></li>
-                                    <li><a class="dropdown-item" href="#">Something else here</a></li>
-                                </ul>
                             </div>
                         </li>
                     </ul>
+                </div>
+
+                <div class="mobile-view-head">
+                    <button class="toggle-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasRight"
+                        aria-controls="offcanvasRight">
+                        <img src="/assets/images/menu.png" alt="" class="toggle-img img-fluid">
+                    </button>
+
+                    <div class="offcanvas offcanvas-end w-100" tabindex="-1" id="offcanvasRight"
+                        aria-labelledby="offcanvasRightLabel">
+                        <div class="offcanvas-header off-head">
+                            <h5 class="offcanvas-title" id="offcanvasRightLabel">
+                                <img src="/assets/images/logo-6.png" alt="" class="off-logo">
+                            </h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close">
+                            </button>
+                        </div>
+                        <div class="offcanvas-body">
+                            <ul class="off-ul">
+                                <li class="off-li"><a class="off-a" href="#">
+                                        <div class="dropdownn off-drop">
+                                            <a class="dropdown-toggle off-drop off-a" href="#" role="button"
+                                                data-bs-toggle="dropdown" aria-expanded="false">
+                                                Travel Insurance
+                                                <img class="arrow" src="/assets/images/Vector.svg" alt="">
+                                            </a>
+
+                                            <ul class="dropdown-menu off-drop-ul">
+                                                <li><a class="dropdown-item-mega off-drop-menu" href="#">Plans</a></li>
+                                                <li><a class="dropdown-item-mega off-drop-menu" href="#">Upgrades</a></li>
+                                                <li><a class="dropdown-item-mega off-drop-menu" href="#">Traveller Type</a>
+                                                </li>
+                                                <li><a class="dropdown-item-mega off-drop-menu" href="#">Trip Type</a></li>
+                                                <li><a class="dropdown-item-mega off-drop-menu" href="#">Benefits</a></li>
+                                            </ul>
+                                        </div>
+                                    </a></li>
+                                <li class="off-li"><a class="off-a" href="/pages/plan-page.html">Emergency Assistance</a></li>
+                                <li class="off-li"><a class="off-a" href="/pages/document.html">Customer Service</a></li>
+                            </ul>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
